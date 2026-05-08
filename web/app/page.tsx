@@ -2,6 +2,7 @@ import { loadOriginalityData } from "@/lib/originality-data";
 import { StatTile } from "@/components/StatTile";
 import { Leaderboard } from "@/components/Leaderboard";
 import { ScoopCard } from "@/components/ScoopCard";
+import WhatIsThisBanner from "@/components/WhatIsThisBanner";
 import { formatNumber } from "@/lib/formatting";
 
 export default async function Home() {
@@ -22,18 +23,36 @@ export default async function Home() {
   const latestScoops = data.scoops.slice(0, 8);
 
   return (
-    <div className="px-4 sm:px-6 py-8 max-w-7xl mx-auto">
+    <div className="px-4 sm:px-6 py-8 sm:py-10 max-w-7xl mx-auto">
       <header className="max-w-3xl">
-        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
-          Who breaks <span className="text-accent">the story?</span>
+        <div className="inline-flex items-center gap-2 rounded-full border border-line/70 bg-bg-elevated/60 px-3 py-1 text-[11px] uppercase tracking-wider text-ink-muted">
+          <span
+            aria-hidden
+            className="inline-block w-1.5 h-1.5 rounded-full bg-accent animate-pulse"
+          />
+          Snapshot leaderboard
+        </div>
+        <h1 className="mt-4 text-3xl sm:text-5xl font-semibold tracking-tight text-ink leading-[1.1]">
+          Who breaks{" "}
+          <span className="bg-gradient-to-r from-accent to-accent-alt bg-clip-text text-transparent">
+            the story?
+          </span>
         </h1>
-        <p className="mt-3 text-ink-muted">
-          When N daily.dev sources cover the same story, who got there first — and who just echoed
-          minutes, hours, or days later? This is the originality leaderboard.
+        <p className="mt-4 text-ink-muted text-[15px] sm:text-base leading-relaxed">
+          When multiple daily.dev sources cover the same story, who got there
+          first — and who just echoed minutes, hours, or days later? This is
+          the originality leaderboard.
         </p>
       </header>
 
-      <section className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div className="mt-8">
+        <WhatIsThisBanner />
+      </div>
+
+      <section
+        aria-label="Headline statistics"
+        className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3"
+      >
         <StatTile
           label="Posts analyzed"
           value={formatNumber(data.stats.posts_analyzed)}
@@ -51,7 +70,7 @@ export default async function Home() {
         />
       </section>
 
-      <section className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <section className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6">
         <Leaderboard
           title="Top scoopers"
           subtitle="Highest weighted originality — first to a story most often."
@@ -67,11 +86,18 @@ export default async function Home() {
         />
       </section>
 
-      <section className="mt-10">
-        <header className="mb-3 flex items-baseline justify-between">
-          <h2 className="text-lg font-semibold text-ink">Latest scoops</h2>
-          <span className="text-xs text-ink-muted">
-            top {latestScoops.length} of {data.scoops.length} highlighted
+      <section className="mt-12">
+        <header className="mb-4 flex items-baseline justify-between">
+          <div>
+            <h2 className="text-lg sm:text-xl font-semibold text-ink">
+              Latest scoops
+            </h2>
+            <p className="mt-0.5 text-xs text-ink-muted">
+              Recent stories where one source clearly broke first.
+            </p>
+          </div>
+          <span className="text-xs text-ink-muted whitespace-nowrap">
+            top {latestScoops.length} of {data.scoops.length}
           </span>
         </header>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -81,10 +107,28 @@ export default async function Home() {
         </div>
       </section>
 
-      <footer className="mt-16 border-t border-line pt-4 text-xs text-ink-subtle">
-        Generated {new Date(data.generated_at).toLocaleString()} · {data.stats.method_breakdown.url} URL-clustered ·{" "}
-        {data.stats.method_breakdown.title_similarity} title-clustered
-      </footer>
+      <div className="mt-16 border-t border-line pt-4 text-xs text-ink-subtle flex flex-wrap items-center gap-x-3 gap-y-1">
+        <span>
+          Generated{" "}
+          <span className="text-ink-muted">
+            {new Date(data.generated_at).toLocaleString()}
+          </span>
+        </span>
+        <span aria-hidden className="text-ink-subtle/40">·</span>
+        <span>
+          <span className="font-mono text-ink-muted">
+            {data.stats.method_breakdown.url}
+          </span>{" "}
+          URL-clustered
+        </span>
+        <span aria-hidden className="text-ink-subtle/40">·</span>
+        <span>
+          <span className="font-mono text-ink-muted">
+            {data.stats.method_breakdown.title_similarity}
+          </span>{" "}
+          title-clustered
+        </span>
+      </div>
     </div>
   );
 }

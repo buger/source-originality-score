@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "PORT=3001 next start",
     "lint": "next lint",
+    "generate-og": "node scripts/generate-og.mjs",
     "generate-mock": "node scripts/generate-mock-originality.mjs"
   },
   "dependencies": {

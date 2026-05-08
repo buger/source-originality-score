@@ -21,7 +21,8 @@ export function SourceRow({ source, rankOverride, emphasis }: SourceRowProps) {
   return (
     <Link
       href={`/source/${source.handle}`}
-      className="block rounded-md border border-transparent px-3 py-2.5 transition hover:border-line hover:bg-bg-elevated"
+      prefetch
+      className="block rounded-md border border-transparent px-3 py-2.5 transition-colors duration-150 hover:border-line hover:bg-bg-panel/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
     >
       <div className="flex items-baseline gap-3">
         <div className="w-7 shrink-0 text-right font-mono text-sm text-ink-subtle">{rank}</div>

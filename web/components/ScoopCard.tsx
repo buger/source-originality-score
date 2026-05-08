@@ -6,7 +6,8 @@ export function ScoopCard({ scoop }: { scoop: ScoopHighlight }) {
   return (
     <Link
       href={`/topic/${scoop.topic_id}`}
-      className="group block rounded-lg border border-line bg-bg-elevated p-4 transition hover:border-accent/60 hover:bg-bg-panel"
+      prefetch
+      className="group block rounded-lg border border-line bg-bg-elevated p-4 transition-colors duration-150 hover:border-accent/60 hover:bg-bg-panel focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
     >
       <div className="flex items-start gap-3">
         <div className="text-accent-gold" aria-hidden>

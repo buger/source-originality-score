@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bgglow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1a1e27" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2e6a"/>
+      <stop offset="100%" stop-color="#ff7aa8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgglow)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#262b36" stroke-width="1" stroke-opacity="0.5">
+    <line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="480" x2="1200" y2="480"/><line x1="0" y1="540" x2="1200" y2="540"/><line x1="0" y1="600" x2="1200" y2="600"/><line x1="0" y1="660" x2="1200" y2="660"/>
+    <line x1="0" y1="0" x2="0" y2="630"/><line x1="60" y1="0" x2="60" y2="630"/><line x1="120" y1="0" x2="120" y2="630"/><line x1="180" y1="0" x2="180" y2="630"/><line x1="240" y1="0" x2="240" y2="630"/><line x1="300" y1="0" x2="300" y2="630"/><line x1="360" y1="0" x2="360" y2="630"/><line x1="420" y1="0" x2="420" y2="630"/><line x1="480" y1="0" x2="480" y2="630"/><line x1="540" y1="0" x2="540" y2="630"/><line x1="600" y1="0" x2="600" y2="630"/><line x1="660" y1="0" x2="660" y2="630"/><line x1="720" y1="0" x2="720" y2="630"/><line x1="780" y1="0" x2="780" y2="630"/><line x1="840" y1="0" x2="840" y2="630"/><line x1="900" y1="0" x2="900" y2="630"/><line x1="960" y1="0" x2="960" y2="630"/><line x1="1020" y1="0" x2="1020" y2="630"/><line x1="1080" y1="0" x2="1080" y2="630"/><line x1="1140" y1="0" x2="1140" y2="630"/><line x1="1200" y1="0" x2="1200" y2="630"/>
+  </g>
+
+  <!-- left text block -->
+  <g>
+    <g transform="translate(70 80)">
+      <circle cx="8" cy="8" r="7" fill="#ff2e6a"/>
+      <text x="24" y="13" fill="#9aa0ac" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="500" letter-spacing="0.04em">SOURCE ORIGINALITY SCORE</text>
+    </g>
+
+    <text x="70" y="220" fill="#e6e8ec" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="78" font-weight="700" letter-spacing="-0.02em">Who breaks</text>
+    <text x="70" y="305" fill="url(#accent)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="78" font-weight="700" letter-spacing="-0.02em">the story?</text>
+
+    <text x="70" y="380" fill="#9aa0ac" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="400">When N daily.dev sources cover</text>
+    <text x="70" y="412" fill="#9aa0ac" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="400">the same story — who got there first,</text>
+    <text x="70" y="444" fill="#9aa0ac" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="400">and who just echoed?</text>
+
+    <line x1="70" y1="510" x2="220" y2="510" stroke="#ff2e6a" stroke-width="3"/>
+    <text x="70" y="540" fill="#6a7180" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="500" letter-spacing="0.04em">DAILY.DEV PUBLIC API HACKATHON · 2026</text>
+  </g>
+
+  <!-- mock leaderboard -->
+  <g>
+    <text x="640" y="222" fill="#9aa0ac" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="0.08em">TOP SCOOPERS</text>
+    
+    <g>
+      <rect x="640" y="240" width="500" height="50" rx="8" fill="#13161d" stroke="#262b36" stroke-width="1"/>
+      <text x="656" y="272" fill="#6a7180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500">#1</text>
+      <text x="696" y="272" fill="#f5c451" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="600">★ TechCrunch</text>
+      <rect x="860" y="261" width="260" height="6" rx="3" fill="#0b0d12"/>
+      <rect x="860" y="261" width="276" height="6" rx="3" fill="#f5c451"/>
+      <text x="1124" y="272" text-anchor="end" fill="#9aa0ac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">92%</text>
+    </g>
+  
+
+    <g>
+      <rect x="640" y="302" width="500" height="50" rx="8" fill="#13161d" stroke="#262b36" stroke-width="1"/>
+      <text x="656" y="334" fill="#6a7180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500">#2</text>
+      <text x="696" y="334" fill="#e6e8ec" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">The Verge</text>
+      <rect x="860" y="323" width="260" height="6" rx="3" fill="#0b0d12"/>
+      <rect x="860" y="323" width="243.00000000000003" height="6" rx="3" fill="#ff2e6a"/>
+      <text x="1124" y="334" text-anchor="end" fill="#9aa0ac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">81%</text>
+    </g>
+  
+
+    <g>
+      <rect x="640" y="364" width="500" height="50" rx="8" fill="#13161d" stroke="#262b36" stroke-width="1"/>
+      <text x="656" y="396" fill="#6a7180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500">#3</text>
+      <text x="696" y="396" fill="#e6e8ec" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">Hacker News</text>
+      <rect x="860" y="385" width="260" height="6" rx="3" fill="#0b0d12"/>
+      <rect x="860" y="385" width="222" height="6" rx="3" fill="#ff2e6a"/>
+      <text x="1124" y="396" text-anchor="end" fill="#9aa0ac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">74%</text>
+    </g>
+  
+
+    <g>
+      <rect x="640" y="426" width="500" height="50" rx="8" fill="#13161d" stroke="#262b36" stroke-width="1"/>
+      <text x="656" y="458" fill="#6a7180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500">#4</text>
+      <text x="696" y="458" fill="#e6e8ec" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">Ars Technica</text>
+      <rect x="860" y="447" width="260" height="6" rx="3" fill="#0b0d12"/>
+      <rect x="860" y="447" width="204.00000000000003" height="6" rx="3" fill="#a8174a"/>
+      <text x="1124" y="458" text-anchor="end" fill="#9aa0ac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">68%</text>
+    </g>
+  
+
+    <g>
+      <rect x="640" y="488" width="500" height="50" rx="8" fill="#13161d" stroke="#262b36" stroke-width="1"/>
+      <text x="656" y="520" fill="#6a7180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500">#5</text>
+      <text x="696" y="520" fill="#e6e8ec" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">InfoQ</text>
+      <rect x="860" y="509" width="260" height="6" rx="3" fill="#0b0d12"/>
+      <rect x="860" y="509" width="153" height="6" rx="3" fill="#a8174a"/>
+      <text x="1124" y="520" text-anchor="end" fill="#9aa0ac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">51%</text>
+    </g>
+  
+  </g>
+</svg>
